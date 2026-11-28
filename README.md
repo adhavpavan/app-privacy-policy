@@ -24,6 +24,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | Chiplens: Device Info & Specs (iOS, iPadOS, macOS) | `com.techdev.chiplens` | https://adhavpavan.github.io/app-privacy-policy/chiplens/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/chiplens/support/ |
 | Long Screenshot & Stitch (iOS, iPadOS; project Fullscroll) | `com.techdev.fullscroll` | https://adhavpavan.github.io/app-privacy-policy/fullscroll/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/fullscroll/support/ |
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
+| Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 
 ## Hosting
 
