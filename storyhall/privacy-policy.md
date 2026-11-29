@@ -1,6 +1,6 @@
 # Privacy Policy — StoryHall for Apple Vision Pro
 
-Effective date: 2026-11-29 · Developer: Pawan Adhav
+Effective date: 2026-11-29 · Developer: Pavan Adhav
 
 **In short:** StoryHall collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
 stays on your device.
