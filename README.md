@@ -26,6 +26,31 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
 | Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 | StoryHall: Family Museum (visionOS) | `com.techdev.memoryverse` | https://adhavpavan.github.io/app-privacy-policy/storyhall/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/storyhall/support/ |
+| Narrately: Text to Speech PDF (iOS, iPadOS, macOS, visionOS; formerly Read Aloud) | `com.techdev.readitaloud` | https://adhavpavan.github.io/app-privacy-policy/readitaloud/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/readitaloud/support/ · `narrately/` only redirects here |
+
+## Also published on burrowbit.com
+
+The iOS apps' primary policy and support pages are on the studio website: `https://burrowbit.com/<slug>/privacy/` and
+`https://burrowbit.com/<slug>/support/` (support e-mail there: support@burrowbit.com). This repo is the mirror, kept so the
+links inside shipped app builds keep working; never delete a folder here. The policies themselves still give
+tecdroiddeveloper@gmail.com as contact.
+
+Any policy change updates all three, saying the same thing: the app repo `docs/policy` (+ in-app copy), this repo, and
+`apps-growth-website/src/_data/apps.json` (privacy fields); then rebuild and deploy the site.
+
+| Site slug | Folder here |
+|---|---|
+| focused | `focused-ios` |
+| narrately | `readitaloud` |
+| remote-io | `remotio` |
+| network-scanner | `wifi-analyzer-ios` |
+| spokenote | `spokenote` |
+| long-screenshot | `fullscroll` |
+| widgetwell | `widgetwell` |
+| stress-pulse | `stress-pulse` |
+| scanit | `qrbuddy` |
+| chiplens | `chiplens` |
+| storyhall | `storyhall` |
 
 ## Hosting
 
@@ -62,6 +87,7 @@ the source of truth is the app repo.
 | ScanIt (iOS) | `new-apps/qr-barcode-kit/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `qrbuddy/privacy-policy.md`, `qrbuddy/index.html`, `qrbuddy/support/index.html` |
 | Remotio (iOS) | `new-apps/universal-tv-remote/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `remotio/privacy-policy.md`, `remotio/index.html`, `remotio/support/index.html` |
 | Chiplens (iOS) | `new-apps/research/device-info-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `chiplens/privacy-policy.md`, `chiplens/index.html`, `chiplens/support/index.html` |
+| Narrately (iOS) | `new-apps/lumen/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (source still says Read Aloud; rename to Narrately when copying) | `readitaloud/privacy-policy.md`, `readitaloud/index.html`, `readitaloud/support/index.html` |
 
 Focused (`focused-screentime-control` repo):
 1. Change the policy in the app repo (bump the effective date) together with the in-app copy
