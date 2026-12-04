@@ -23,11 +23,11 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:28px}
 <section><h2>In short</h2>
 <p>Remote-IO does <strong>not collect, sell or share</strong> any personal data. There is no account, no advertising and no analytics. The app talks only to devices on your own home network, and only when you use it. The one exception is crash reports: if the app crashes, a technical report goes to Firebase Crashlytics (Google) so we can fix it (§4).</p>
 </section>
-<section><h2>1. What the app processes and where</h2>
+<section id="s1"><h2>1. What the app processes and where</h2>
 <div class="table-wrap"><table><thead><tr><th>What</th><th>Why</th><th>Where it goes</th></tr></thead><tbody><tr><td>Your devices (TVs, IR remotes, lights, plugs, scenes), pinned apps, saved channels, settings</td><td>To remember your setup</td><td>Stays on your phone (and in your own Android backup, if you use it)</td></tr><tr><td>Pairing keys and tokens (TV pairing, Hue, the Daikin adapter key, Home Assistant access token)</td><td>To reconnect without pairing again</td><td>Encrypted on your phone with Android's hardware-backed keystore; <strong>never backed up or shared</strong></td></tr><tr><td>Button presses, text you type for the TV, apps you open</td><td>To control your TV</td><td>Sent directly to your TV over your Wi-Fi</td></tr><tr><td>Voice search</td><td>To search on your TV by voice</td><td>Your phone's speech service turns your voice into text; Remote-IO sends only the text to your TV over your Wi-Fi (see §2)</td></tr><tr><td>Photos, videos and music you pick for "Show on TV" (one file or many, as a slideshow)</td><td>To show them on your TV</td><td>Streamed from your phone to your TV over your Wi-Fi, only while they show (see §2)</td></tr><tr><td>Light, plug and AC commands</td><td>To control your home</td><td>Sent directly to the device (or your own Home Assistant server) over your Wi-Fi, or as IR from your phone</td></tr><tr><td>Crash reports</td><td>To fix bugs</td><td>Sent to Firebase Crashlytics (Google) when the app crashes or hits a serious error (§4). A copy of the last crash also stays on your phone; you can e-mail it from About</td></tr></tbody></table></div>
 <p>Remote-IO has no servers. Apart from crash reports, none of the above is sent to the developer or to any third party by the app.</p>
 </section>
-<section><h2>2. Permissions</h2>
+<section id="s2"><h2>2. Permissions</h2>
 <h3>Local network, Wi-Fi state, multicast, Internet</h3>
 <p>To find your TVs, lights and plugs on your Wi-Fi and send them commands. On Android versions that ask for "local network" or "Nearby devices" access, the same purpose applies.</p>
 <h3>Transmit IR</h3>
@@ -42,29 +42,29 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;margin-top:28px}
 <p>For the notification remote you can turn on in Settings, and for the "Showing on TV" playback notification.</p>
 <p>Remote-IO does not request location, contacts, camera, storage, accessibility or advertising ID access.</p>
 </section>
-<section><h2>3. Backups, sharing your setup, feedback</h2>
+<section id="s3"><h2>3. Backups, sharing your setup, feedback</h2>
 <ul><li>Android may include your device list and settings in your own device backup, under your control. Pairing keys and tokens are excluded.</li><li><strong>Share setup</strong> creates a QR code or file with your TVs, remotes, lights, scenes and labels only when you tap it; you choose who receives it through Android's share sheet. Pairing keys and the Home Assistant token are not included.</li><li>If you e-mail us (help or a crash report), we receive what you send and use it only to answer you.</li></ul>
 </section>
-<section><h2>4. Third-party services</h2>
+<section id="s4"><h2>4. Third-party services</h2>
 <p>No advertising or analytics SDK is included.</p>
 <ul><li><strong>Google Play In-App Review and In-App Updates</strong> (Google Play services), under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. Remote-IO receives no personal data from them.</li><li><strong>Your phone's speech service</strong> for voice search (see §2), provided by your phone or its maker.</li><li>The devices you control (TVs, lights, Home Assistant) are your own; their makers' policies apply to them.</li><li><strong>Firebase Crashlytics</strong> (Google), crash reporting, under <a href="https://policies.google.com/privacy">Google's privacy policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. When the app crashes or hits a serious error, it sends a report: what went wrong in the code (stack trace), the app version, the phone model, Android version, free memory and disk space, and a random installation ID that Crashlytics creates. It contains no name, e-mail, location, contacts, device list, TV names, photos or anything you type. Reports are kept by Firebase for 90 days. Crash reporting is on only in the version from Google Play.</li></ul>
 </section>
-<section><h2>5. Sharing and selling</h2>
+<section id="s5"><h2>5. Sharing and selling</h2>
 <p>We do not sell, rent or share personal data. We do not have any to share.</p>
 </section>
-<section><h2>6. Children</h2>
+<section id="s6"><h2>6. Children</h2>
 <p>Remote-IO is not directed at children and collects no data from anyone.</p>
 </section>
-<section><h2>7. Keeping and deleting data</h2>
+<section id="s7"><h2>7. Keeping and deleting data</h2>
 <p>Everything is stored on your phone. Uninstalling the app, or Settings › Apps › Remote-IO › Clear storage, deletes it. Crash reports are deleted by Firebase after 90 days. They are not linked to you, but if you want them deleted sooner, e-mail <a href="mailto:tecdroiddeveloper@gmail.com">tecdroiddeveloper@gmail.com</a> with the approximate date of the crash and your phone model, and we will delete the matching reports.</p>
 </section>
-<section><h2>8. Security</h2>
+<section id="s8"><h2>8. Security</h2>
 <p>Pairing keys and tokens are encrypted with Android Keystore. Remote-IO uses the encryption each device supports (for example TLS for Samsung, LG, Google TV, Hue and Daikin, and AES encryption for Gree air conditioners) on your local network.</p>
 </section>
-<section><h2>9. Changes</h2>
+<section id="s9"><h2>9. Changes</h2>
 <p>If this policy changes, the new version is published at this address with a new effective date.</p>
 </section>
-<section><h2>10. Contact</h2>
+<section id="s10"><h2>10. Contact</h2>
 <p><a href="mailto:tecdroiddeveloper@gmail.com">tecdroiddeveloper@gmail.com</a></p>
 </section>
 <footer>© 2026 Remote-IO · No account, no ads, no data collected.</footer></main></body></html>
