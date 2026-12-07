@@ -1,6 +1,6 @@
 # Privacy Policy — WiFi Analyzer & Who's on WiFi
 
-Effective date: 1 November 2026 · Package `com.techdev.wifianalyzer` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 1 November 2026 · Package `com.techdev.wifianalyzer` · Contact: support@burrowbit.com
 
 **In short:** WiFi Analyzer is made by TechDev. There is no account and no server of ours, and nothing about your network is uploaded. Device names, your labels, scans, room checks and saved Wake-on-LAN targets stay on this phone. Android requires location permission before an app may see Wi-Fi names; the app never reads your position, never stores it and never uses location in the background. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include network names, IP or hardware addresses, or device names, and you can turn analytics off in Settings. We never sell data.
 
@@ -50,7 +50,7 @@ We do not sell, rent or share personal data. Google processes the Firebase and P
 The app is not directed at children under 13, and we do not knowingly collect personal information from them.
 
 ## 8. Keeping and deleting data
-Scan history is kept for the time you choose in Settings (90 days by default), then deleted. Clear history, Forget network, or uninstalling the app removes the data stored by the app. Files you exported are not touched; delete them where you saved them. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/wifi-analyzer/delete-data/
+Scan history is kept for the time you choose in Settings (90 days by default), then deleted. Clear history, Forget network, or uninstalling the app removes the data stored by the app. Files you exported are not touched; delete them where you saved them. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to support@burrowbit.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/wifi-analyzer/delete-data/
 
 ## 9. Security
 App data is kept in Android's private app storage, which other apps cannot read. Connections to Google services use encryption (HTTPS). Nothing about your network is uploaded by the app.
@@ -59,4 +59,4 @@ App data is kept in Android's private app storage, which other apps cannot read.
 We may update this policy when the app changes. The current version, with its effective date, is always in the app (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/wifi-analyzer/.
 
 ## 11. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.
+Questions or requests about privacy: support@burrowbit.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.

@@ -1,6 +1,6 @@
 # Privacy Policy — Voice Recorder
 
-Effective date: 1 November 2026 · Package `com.techdev.voicerecorder` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 1 November 2026 · Package `com.techdev.voicerecorder` · Contact: support@burrowbit.com
 
 **In short:** Voice Recorder makes, stores and edits recordings on your phone. There is no account and no server of ours. Audio, recording names and notes are never uploaded. The microphone is used only after you tap Record, and a notification stays visible for as long as it records. The app uses the internet only for anonymous crash reports, basic usage statistics and Google Play. Those reports never include your audio. We never sell data.
 
@@ -49,7 +49,7 @@ We do not sell, rent or share personal data. Google processes the Firebase and P
 The app is not directed at children under 13, and we do not knowingly collect personal information from them.
 
 ## 8. Keeping and deleting data
-Recordings stay until you delete them. Deleted recordings wait in Trash for 30 days by default (7, 30 or 90 days in Settings), then they are removed. Uninstalling the app removes the library database and settings, but it keeps the audio files in Recordings/Voice Recorder; delete that folder yourself if you want the audio gone. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/voice-recorder/delete-data/
+Recordings stay until you delete them. Deleted recordings wait in Trash for 30 days by default (7, 30 or 90 days in Settings), then they are removed. Uninstalling the app removes the library database and settings, but it keeps the audio files in Recordings/Voice Recorder; delete that folder yourself if you want the audio gone. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to support@burrowbit.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/voice-recorder/delete-data/
 
 ## 9. Security
 App data is kept in Android's private app storage, which other apps cannot read. Audio files you save sit in the folder you chose. Connections to Google services use encryption (HTTPS). No audio, recording name or note is sent over the internet by the app.
@@ -58,4 +58,4 @@ App data is kept in Android's private app storage, which other apps cannot read.
 We may update this policy when the app changes. The current version, with its effective date, is always in the app (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/voice-recorder/.
 
 ## 11. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.
+Questions or requests about privacy: support@burrowbit.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.

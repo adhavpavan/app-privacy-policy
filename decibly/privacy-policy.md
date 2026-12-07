@@ -1,6 +1,6 @@
 # Privacy Policy — Decibly: Sound Meter & dB
 
-Effective date: 25 October 2026 · Package `com.techdev.decibly` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 25 October 2026 · Package `com.techdev.decibly` · Contact: support@burrowbit.com
 
 **In short:** Decibly measures sound levels on your phone and keeps what you record there. There is no account and no
 server of ours. Microphone sound is turned into levels in memory and is never uploaded. The only audio the app can
@@ -92,7 +92,7 @@ delete a session (with its clips), a single clip or a spot in the app. A deleted
 restored with Undo, and is removed for good, with its clips, the next time the app starts. You can remove everything by uninstalling the app or via Android
 Settings › Apps › Decibly › Storage › Clear storage. Files you exported are not touched; delete them where you saved
 or sent them. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings.
-To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com. Deletion page:
+To ask for deletion of crash or analytics data, write to support@burrowbit.com. Deletion page:
 https://adhavpavan.github.io/app-privacy-policy/decibly/delete-data/
 
 ## 8. Security
@@ -104,4 +104,4 @@ We may update this policy when the app changes. The current version, with its ef
 (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/decibly/.
 
 ## 10. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com
+Questions or requests about privacy: support@burrowbit.com

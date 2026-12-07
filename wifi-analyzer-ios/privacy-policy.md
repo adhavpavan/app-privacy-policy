@@ -42,7 +42,7 @@ We do not sell, rent or share any information. The app collects no personal info
 Everything stays on your device and in your own device backups (and your private iCloud if you turn on iCloud sync (when available)). "Forget this device" removes one device; deleting the app removes all its data. Exports (CSV/JSON) go only where you choose to share them.
 
 ## 7. Changes and contact
-We update this page when the app changes; the effective date is at the top. Questions: tecdroiddeveloper@gmail.com
+We update this page when the app changes; the effective date is at the top. Questions: support@burrowbit.com
 
 ---
 App Store privacy label: **Data Not Collected**. iCloud sync stores data only in the user's own private CloudKit

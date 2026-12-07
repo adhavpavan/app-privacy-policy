@@ -1,6 +1,6 @@
 # Privacy Policy — Image Converter
 
-Effective date: 1 November 2026 · Package `com.techdev.imageconverter` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 1 November 2026 · Package `com.techdev.imageconverter` · Contact: support@burrowbit.com
 
 **In short:** Image Converter converts the photos and PDFs you pick, on your phone. There is no account and no server of ours. No photo, PDF or file name is ever uploaded. The app asks for no storage, photo or camera permission. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include your photos, PDFs or file names. We never sell data.
 
@@ -44,7 +44,7 @@ We do not sell, rent or share personal data. Google processes the Firebase and P
 The app is not directed at children under 13, and we do not knowingly collect personal information from them.
 
 ## 8. Keeping and deleting data
-History stays on your phone for 30 days by default. You can keep it forever, turn it off or clear it in Settings. Clearing the history never deletes your files. Uninstalling the app or clearing its storage removes the history, recipes and settings. Files already saved to Pictures or Documents stay where you put them; delete those yourself. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/image-converter/delete-data/
+History stays on your phone for 30 days by default. You can keep it forever, turn it off or clear it in Settings. Clearing the history never deletes your files. Uninstalling the app or clearing its storage removes the history, recipes and settings. Files already saved to Pictures or Documents stay where you put them; delete those yourself. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash or analytics data, write to support@burrowbit.com with the app instance ID shown in the app's About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/image-converter/delete-data/
 
 ## 9. Security
 App data is kept in Android's private app storage, which other apps cannot read. Connections to Google services use encryption (HTTPS). No photo, PDF or file name is sent over the internet by the app.
@@ -53,4 +53,4 @@ App data is kept in Android's private app storage, which other apps cannot read.
 We may update this policy when the app changes. The current version, with its effective date, is always in the app (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/image-converter/.
 
 ## 11. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.
+Questions or requests about privacy: support@burrowbit.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.

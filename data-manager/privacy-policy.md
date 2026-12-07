@@ -1,6 +1,6 @@
 # Privacy Policy — Data Manager and App Usage
 
-Effective date: 1 November 2026 · Package `com.techdev.internetspeedmeter` · Contact: techdevpavan@gmail.com
+Effective date: 1 November 2026 · Package `com.techdev.internetspeedmeter` · Contact: support@burrowbit.com
 
 **In short:** Data Manager and App Usage reads your screen time, app usage and data usage from Android's own
 statistics and keeps them on your phone. There is no account and no server of ours, and this usage data is never
@@ -78,7 +78,7 @@ The app is not directed at children under 13, and we do not knowingly collect pe
 Data stored by the app stays on your phone until you delete it: Settings → Clear All Data in the app, clearing the
 app's storage in Android Settings, or uninstalling the app removes all of it. Firebase keeps crash reports for 90 days
 and analytics data for up to 14 months. You can reset or delete your advertising ID in your phone's settings. There
-is no account; to ask for deletion of crash or analytics data, write to techdevpavan@gmail.com. Deletion page:
+is no account; to ask for deletion of crash or analytics data, write to support@burrowbit.com. Deletion page:
 https://adhavpavan.github.io/app-privacy-policy/data-manager/delete-data/
 
 ## 8. Security
@@ -89,4 +89,4 @@ We may update this policy when the app changes. The current version, with its ef
 (Settings → Privacy Policy) and at https://adhavpavan.github.io/app-privacy-policy/data-manager/.
 
 ## 10. Contact
-Questions or requests about privacy: techdevpavan@gmail.com
+Questions or requests about privacy: support@burrowbit.com

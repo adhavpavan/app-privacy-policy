@@ -1,6 +1,6 @@
 # Privacy Policy — Measurely: Sound, Level, Lux
 
-Effective date: 24 October 2026 · Package `com.techdev.measurely` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 24 October 2026 · Package `com.techdev.measurely` · Contact: support@burrowbit.com
 
 **In short:** Measurely measures sound, angle, light, motion and air pressure on your phone, and keeps what you record
 there. There is no account and no server of ours. Microphone sound is analysed in memory to compute the level and
@@ -80,7 +80,7 @@ Your recordings and calibrations stay on your phone until you delete them. You c
 (History, or Settings › Delete all sessions), or remove everything by uninstalling the app or via Android Settings ›
 Apps › Measurely › Storage › Clear storage. Files you exported are not touched; delete them where you saved them.
 Firebase keeps crash reports for about 90 days and analytics data according to its retention settings. To ask for
-deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com with the app instance ID shown in the app's
+deletion of crash or analytics data, write to support@burrowbit.com with the app instance ID shown in the app's
 About screen. Deletion page: https://adhavpavan.github.io/app-privacy-policy/measurely/delete-data/
 
 ## 8. Security
@@ -93,4 +93,4 @@ notification, and share cards of a reading made on the phone). The current versi
 https://adhavpavan.github.io/app-privacy-policy/measurely/.
 
 ## 10. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com
+Questions or requests about privacy: support@burrowbit.com

@@ -1,6 +1,6 @@
 # Privacy Policy — Chargewise: Battery Health
 
-Effective date: 22 November 2026 · Package `com.techdev.chargewise` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 22 November 2026 · Package `com.techdev.chargewise` · Contact: support@burrowbit.com
 
 **In short:** Chargewise reads your phone's battery information on the phone itself and keeps your battery history
 there. There is no account and no server of ours, and your battery data is never uploaded. To fix crashes and
@@ -68,7 +68,7 @@ Chargewise is not directed at children under 13, and we do not knowingly collect
 Your battery history stays on your phone until you delete it. You can clear it in the app (Settings), or remove
 everything by uninstalling the app or via Android Settings › Apps › Chargewise › Storage › Clear storage. Firebase keeps
 crash reports for about 90 days and analytics data according to its retention settings. To ask for deletion of crash
-or analytics data, write to tecdroiddeveloper@gmail.com with the app instance ID shown in the app's About screen.
+or analytics data, write to support@burrowbit.com with the app instance ID shown in the app's About screen.
 Deletion page: https://adhavpavan.github.io/app-privacy-policy/chargewise/delete-data/
 
 ## 8. Security
@@ -80,4 +80,4 @@ We may update this policy when the app changes, for example when a new feature r
 its effective date, is always in the app (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/chargewise/.
 
 ## 10. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com
+Questions or requests about privacy: support@burrowbit.com

@@ -1,6 +1,6 @@
 # Privacy Policy — Corelyze: CPU & Device Info
 
-Effective date: 17 October 2026 · Package `com.techdev.corelyze` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 17 October 2026 · Package `com.techdev.corelyze` · Contact: support@burrowbit.com
 
 **In short:** Corelyze reads your phone's hardware and software details on the phone itself and shows them to you.
 There is no account and no server of ours, and your device information is never uploaded. To fix crashes and
@@ -72,7 +72,7 @@ Corelyze is not directed at children under 13, and we do not knowingly collect p
 ## 7. Keeping and deleting data
 Data stored by the app stays on your phone until you delete it; uninstalling the app or clearing its storage removes
 all of it. Firebase keeps crash reports for about 90 days and analytics data according to its retention settings.
-To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com. Deletion page:
+To ask for deletion of crash or analytics data, write to support@burrowbit.com. Deletion page:
 https://adhavpavan.github.io/app-privacy-policy/corelyze/delete-data/
 
 ## 8. Security
@@ -83,4 +83,4 @@ We may update this policy when the app changes. The current version, with its ef
 (menu → Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/corelyze/.
 
 ## 10. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com
+Questions or requests about privacy: support@burrowbit.com

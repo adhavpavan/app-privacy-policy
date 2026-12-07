@@ -44,4 +44,4 @@ Stress Pulse is a wellness app. It is not a medical device and does not diagnose
 We update this page when the app changes; the effective date is at the top.
 
 ## 7. Contact
-tecdroiddeveloper@gmail.com
+support@burrowbit.com

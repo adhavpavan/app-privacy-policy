@@ -44,4 +44,4 @@ all its data.
 We update this page when the app changes; the effective date is at the top.
 
 ## 7. Contact
-tecdroiddeveloper@gmail.com
+support@burrowbit.com

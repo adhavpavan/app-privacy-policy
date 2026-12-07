@@ -69,4 +69,4 @@ and in the app (Me → Privacy policy).
 
 ## 10. Contact
 
-Questions or requests about privacy? Write to tecdroiddeveloper@gmail.com.
+Questions or requests about privacy? Write to support@burrowbit.com.

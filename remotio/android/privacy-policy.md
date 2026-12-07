@@ -3,7 +3,7 @@
 _Effective date: 4 December 2026._
 
 Remote-IO ("the app") is a TV remote control and smart-home remote for Android, made by an independent developer
-(contact: tecdroiddeveloper@gmail.com).
+(contact: support@burrowbit.com).
 
 ## In short
 Remote-IO does **not collect, sell or share** any personal data. There is no account, no advertising and no
@@ -85,7 +85,7 @@ Remote-IO is not directed at children and collects no data from anyone.
 ## 7. Keeping and deleting data
 Everything is stored on your phone. Uninstalling the app, or Settings › Apps › Remote-IO › Clear storage, deletes it.
 Crash reports are deleted by Firebase after 90 days. They are not linked to you, but if you want them deleted
-sooner, e-mail tecdroiddeveloper@gmail.com with the approximate date of the crash and your phone model, and we will
+sooner, e-mail support@burrowbit.com with the approximate date of the crash and your phone model, and we will
 delete the matching reports.
 
 ## 8. Security
@@ -97,4 +97,4 @@ your local network.
 If this policy changes, the new version is published at this address with a new effective date.
 
 ## 10. Contact
-tecdroiddeveloper@gmail.com
+support@burrowbit.com

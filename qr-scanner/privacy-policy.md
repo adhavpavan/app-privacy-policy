@@ -2,7 +2,7 @@
 
 **Effective date:** 2026-11-08
 **App:** QR Code Scanner & Generator (`com.techdev.qrscanner`) for Android
-**Contact:** [tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com)
+**Contact:** [support@burrowbit.com](mailto:support@burrowbit.com)
 
 **In short:** what you scan and create stays on your phone. There is no account and no server of ours. Camera
 frames are read in memory to find codes and are never saved or sent. Reading a code and checking a link work
@@ -104,7 +104,7 @@ Settings, or set history to auto-delete after 30 or 90 days. Uninstalling the ap
 QR Code Scanner & Generator › Storage › Clear storage, removes everything on the phone. Files you exported are not
 touched; delete them where you saved them. Firebase keeps crash reports for about 90 days and analytics data
 according to its retention settings. To ask for deletion of crash or analytics data, write to
-[tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com) with the app instance ID shown in the app's About
+[support@burrowbit.com](mailto:support@burrowbit.com) with the app instance ID shown in the app's About
 screen. Deletion page: <https://adhavpavan.github.io/app-privacy-policy/qr-scanner/delete-data/>
 
 ## 8. Security
@@ -116,4 +116,4 @@ We may update this policy when the app changes. The current version, with its ef
 (menu › Privacy policy) and at <https://adhavpavan.github.io/app-privacy-policy/qr-scanner/>.
 
 ## 10. Contact
-Questions or requests about privacy: [tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com)
+Questions or requests about privacy: [support@burrowbit.com](mailto:support@burrowbit.com)

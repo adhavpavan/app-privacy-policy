@@ -33,7 +33,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 The iOS apps' primary policy and support pages are on the studio website: `https://burrowbit.com/<slug>/privacy/` and
 `https://burrowbit.com/<slug>/support/` (support e-mail there: support@burrowbit.com). This repo is the mirror, kept so the
 links inside shipped app builds keep working; never delete a folder here. The policies themselves still give
-tecdroiddeveloper@gmail.com as contact.
+support@burrowbit.com as contact.
 
 Any policy change updates all three, saying the same thing: the app repo `docs/policy` (+ in-app copy), this repo, and
 `apps-growth-website/src/_data/apps.json` (privacy fields); then rebuild and deploy the site.

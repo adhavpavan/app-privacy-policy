@@ -1,6 +1,6 @@
 # Privacy Policy — Northwise: Digital Compass
 
-Effective date: 25 October 2026 · Package `com.techdev.northwise` · Contact: tecdroiddeveloper@gmail.com
+Effective date: 25 October 2026 · Package `com.techdev.northwise` · Contact: support@burrowbit.com
 
 **In short:** Northwise shows your heading, the sun and the moon, and keeps what you save on your phone. There is no
 account and no server of ours. Location is optional: it is asked only when you tap "Use my location", used only while
@@ -76,7 +76,7 @@ Your saved position, bearings, places and settings stay on your phone until you 
 and places in the app and remove the saved position on the Position screen, or remove everything by uninstalling the
 app or via Android Settings › Apps › Northwise › Storage › Clear storage. Images you shared are not touched; delete
 them where you sent them. Firebase keeps crash reports for about 90 days and analytics data according to its retention
-settings. To ask for deletion of crash or analytics data, write to tecdroiddeveloper@gmail.com. Deletion page:
+settings. To ask for deletion of crash or analytics data, write to support@burrowbit.com. Deletion page:
 https://adhavpavan.github.io/app-privacy-policy/northwise/delete-data/
 
 ## 8. Security
@@ -88,4 +88,4 @@ We may update this policy when the app changes. The current version, with its ef
 (menu › Privacy policy) and at https://adhavpavan.github.io/app-privacy-policy/northwise/.
 
 ## 10. Contact
-Questions or requests about privacy: tecdroiddeveloper@gmail.com
+Questions or requests about privacy: support@burrowbit.com

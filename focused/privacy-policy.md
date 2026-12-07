@@ -2,7 +2,7 @@
 
 **Effective date:** 19 November 2026
 **App:** Focused: Screen Time Control (`com.techdev.focused`) for Android phones and tablets, and for Android TV
-**Contact:** [tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com)
+**Contact:** [support@burrowbit.com](mailto:support@burrowbit.com)
 
 This policy explains how Focused: Screen Time Control ("Focused", "the app", "we") handles information. It covers
 the phone app and the Android TV app (same package name). Sections 1 to 9 describe the phone app; section 10
@@ -159,7 +159,7 @@ you saved elsewhere are yours to delete. We store none of your usage data, so th
 on a server. Crash reports are deleted automatically by Firebase after about 90 days. Analytics data is kept by Google
 for a limited time, as configured in Firebase (by default 2 months for user-level data). You can also reset or delete
 your advertising ID in your phone's settings. To ask for earlier deletion, write to
-[tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com).
+[support@burrowbit.com](mailto:support@burrowbit.com).
 
 ## 8. Security
 
@@ -213,4 +213,4 @@ Watch history older than about 13 months and time's-up events older than about 4
 ## 11. Contact
 
 Questions or requests about privacy? Write to
-[tecdroiddeveloper@gmail.com](mailto:tecdroiddeveloper@gmail.com).
+[support@burrowbit.com](mailto:support@burrowbit.com).
