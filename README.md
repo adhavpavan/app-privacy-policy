@@ -27,6 +27,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 | StoryHall: Family Museum (visionOS) | `com.techdev.memoryverse` | https://adhavpavan.github.io/app-privacy-policy/storyhall/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/storyhall/support/ |
 | Narrately: Text to Speech PDF (iOS, iPadOS, macOS, visionOS; formerly Read Aloud) | `com.techdev.readitaloud` | https://adhavpavan.github.io/app-privacy-policy/readitaloud/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/readitaloud/support/ · `narrately/` only redirects here |
+| Spaceroom: Photo Cleaner (iOS, iPadOS) | `com.techdev.photocleaner` | https://adhavpavan.github.io/app-privacy-policy/spaceroom/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/spaceroom/support/ |
 
 ## Also published on burrowbit.com
 
@@ -51,6 +52,7 @@ Any policy change updates all three, saying the same thing: the app repo `docs/p
 | scanit | `qrbuddy` |
 | chiplens | `chiplens` |
 | storyhall | `storyhall` |
+| spaceroom | `spaceroom` |
 
 ## Hosting
 
@@ -88,6 +90,7 @@ the source of truth is the app repo.
 | Remotio (iOS) | `new-apps/universal-tv-remote/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `remotio/privacy-policy.md`, `remotio/index.html`, `remotio/support/index.html` |
 | Chiplens (iOS) | `new-apps/research/device-info-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `chiplens/privacy-policy.md`, `chiplens/index.html`, `chiplens/support/index.html` |
 | Narrately (iOS) | `new-apps/lumen/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (source still says Read Aloud; rename to Narrately when copying) | `readitaloud/privacy-policy.md`, `readitaloud/index.html`, `readitaloud/support/index.html` |
+| Spaceroom (iOS) | `new-apps/photo-cleaner-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `spaceroom/privacy-policy.md`, `spaceroom/index.html`, `spaceroom/support/index.html` |
 
 Focused (`focused-screentime-control` repo):
 1. Change the policy in the app repo (bump the effective date) together with the in-app copy
