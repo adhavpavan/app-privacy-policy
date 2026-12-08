@@ -23,6 +23,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | Remote-IO: TV Remote Control (iOS) | `com.techdev.remotio` | https://adhavpavan.github.io/app-privacy-policy/remotio/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/remotio/support/ |
 | Chiplens: Device Info & Specs (iOS, iPadOS, macOS) | `com.techdev.chiplens` | https://adhavpavan.github.io/app-privacy-policy/chiplens/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/chiplens/support/ |
 | Long Screenshot & Stitch (iOS, iPadOS; project Fullscroll) | `com.techdev.fullscroll` | https://adhavpavan.github.io/app-privacy-policy/fullscroll/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/fullscroll/support/ |
+| Pagemint: PDF Editor & Scanner (iOS, iPadOS) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/pagemint/support/ |
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
 | Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 | StoryHall: Family Museum (visionOS) | `com.techdev.memoryverse` | https://adhavpavan.github.io/app-privacy-policy/storyhall/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/storyhall/support/ |
@@ -47,6 +48,7 @@ Any policy change updates all three, saying the same thing: the app repo `docs/p
 | network-scanner | `wifi-analyzer-ios` |
 | spokenote | `spokenote` |
 | long-screenshot | `fullscroll` |
+| all-in-one-pdf-ios | `pagemint` |
 | widgetwell | `widgetwell` |
 | stress-pulse | `stress-pulse` |
 | scanit | `qrbuddy` |
@@ -91,6 +93,7 @@ the source of truth is the app repo.
 | Chiplens (iOS) | `new-apps/research/device-info-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `chiplens/privacy-policy.md`, `chiplens/index.html`, `chiplens/support/index.html` |
 | Narrately (iOS) | `new-apps/lumen/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (source still says Read Aloud; rename to Narrately when copying) | `readitaloud/privacy-policy.md`, `readitaloud/index.html`, `readitaloud/support/index.html` |
 | Spaceroom (iOS) | `new-apps/photo-cleaner-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `spaceroom/privacy-policy.md`, `spaceroom/index.html`, `spaceroom/support/index.html` |
+| Pagemint (iOS) | `new-apps/all-in-one-pdf-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (or `scripts/sync_policy.sh`) | `pagemint/privacy-policy.md`, `pagemint/index.html`, `pagemint/support/index.html` |
 
 Focused (`focused-screentime-control` repo):
 1. Change the policy in the app repo (bump the effective date) together with the in-app copy
