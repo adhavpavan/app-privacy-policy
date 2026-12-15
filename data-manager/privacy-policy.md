@@ -1,13 +1,13 @@
 # Privacy Policy — Data Manager and App Usage
 
-Effective date: 1 November 2026 · Package `com.techdev.internetspeedmeter` · Contact: support@burrowbit.com
+Effective date: 15 December 2026 · Package `com.techdev.internetspeedmeter` · Contact: support@burrowbit.com
 
 **In short:** Data Manager and App Usage reads your screen time, app usage and data usage from Android's own
 statistics and keeps them on your phone. There is no account and no server of ours, and this usage data is never
 uploaded. To fix crashes and understand how the app is used in general, the app uses Google Firebase Crashlytics
 (crash reports) and Firebase Analytics (app interactions such as app opens and screens viewed). The free version may
-show native ads from Google AdMob, with a consent form where the law requires one. "Remove ads" is bought through
-Google Play. We never sell data.
+show native ads from Google AdMob, with a consent form where the law requires one. Data Manager Pro (which turns ads
+off) is bought through Google Play. We never sell data.
 
 ## 1. What the app processes, and where
 All usage processing happens on your device. What the app stores is kept in its private storage (local database and
@@ -38,7 +38,7 @@ Google account, and moves them to a new phone. Android manages that backup; we c
 - **Request uninstall** — only when you tap Uninstall in App details; Android asks you to confirm.
 - **Internet and network state** — for Firebase, ads and consent, and Google Play (purchases, updates, reviews).
 - **Advertising ID** — used by AdMob and Firebase Analytics.
-- **Google Play billing** — for the "Remove ads" purchase.
+- **Google Play billing** — for Data Manager Pro (and the earlier "Remove ads" purchase).
 
 ## 3. Exports, backups and feedback
 Reports, backup files and data files you export are created on your phone and go only where you save or share them
@@ -63,8 +63,10 @@ The app includes Google components that follow Google's privacy policy (https://
   requested; you can change it at any time in Settings → Privacy options. AdMob may use cookies, the advertising ID,
   your IP address (approximate location) and your interactions with ads to show, personalise and measure ads.
   https://policies.google.com/technologies/ads
-- **Google Play Billing** — the one-time "Remove ads" purchase. Google handles payment; the app only learns whether
-  your Google account owns it. Owners never see ads.
+- **Google Play Billing** — Data Manager Pro: a one-time lifetime purchase or a yearly subscription (with a free
+  trial for new subscribers); the earlier one-time "Remove ads" purchase counts as Pro. Google handles payment; the
+  app only learns what your Google account owns. Subscriptions are managed and cancelled in Google Play. Pro owners
+  never see ads.
 - **Google Play in-app updates and in-app review** — to offer updates and, now and then, a rating prompt.
 
 ## 5. Sharing and selling
