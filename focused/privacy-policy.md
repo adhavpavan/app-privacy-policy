@@ -1,6 +1,6 @@
 # Privacy Policy — Focused: Screen Time Control
 
-**Effective date:** 19 November 2026
+**Effective date:** 15 December 2026
 **App:** Focused: Screen Time Control (`com.techdev.focused`) for Android phones and tablets, and for Android TV
 **Contact:** [support@burrowbit.com](mailto:support@burrowbit.com)
 
@@ -123,6 +123,8 @@ The app includes these Google components, which are governed by
   exit (a one-time purchase that ends a strict or Deep focus session, or lifts a strict limit until midnight). The
   purchase carries only an internal number of that session or limit (never its name or apps), so the app can end the
   right one. We never see your payment details; Google Play only tells the app whether a purchase was made.
+  It also sells the optional **Focused Pro** on the phone (a one-time purchase or a yearly subscription with a free
+  trial); Google Play handles the payment and tells the app only whether you own Pro.
 - **Google AdMob and the User Messaging Platform (UMP)** — **ads are currently turned off** and no ads are requested.
   If a future version shows ads, you will be asked for consent where the law requires it (for example in the EEA, the
   UK and some US states) and can change your choice in the app. AdMob may then collect device identifiers such as the

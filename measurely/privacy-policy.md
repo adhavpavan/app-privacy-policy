@@ -62,10 +62,11 @@ The app includes Google components that follow Google's privacy policy (https://
 - **Firebase Analytics** (release builds) — automatically collected events (first open, sessions, screens viewed)
   with an app instance ID and the advertising ID. Your readings, recordings, notes and audio are not sent.
 - **Google Play in-app updates and in-app review** — to offer updates and, occasionally, a review prompt.
-- **Google Play Billing** — included for a possible future one-time "Pro" purchase, but **not active in this version**:
-  every feature is free and nothing can be bought.
+- **Google Play Billing** — used for the optional Measurely Pro (a one-time lifetime purchase or a yearly subscription).
+  Google handles the payment; the app only learns whether Pro is owned by your Google account. Every feature that was
+  free before Pro stays free.
 - **Google AdMob and User Messaging Platform** — included for possible future ads, but **not active in this version**:
-  no ads are shown and AdMob is never started. If ads or purchases are ever turned on, this policy will be updated
+  no ads are shown and AdMob is never started. If ads are ever turned on, this policy will be updated
   first and the app will ask for consent where the law requires it.
 
 ## 5. Sharing and selling

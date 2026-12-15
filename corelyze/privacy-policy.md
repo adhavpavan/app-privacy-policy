@@ -1,12 +1,12 @@
 # Privacy Policy — Corelyze: CPU & Device Info
 
-Effective date: 17 October 2026 · Package `com.techdev.corelyze` · Contact: support@burrowbit.com
+Effective date: 15 December 2026 · Package `com.techdev.corelyze` · Contact: support@burrowbit.com
 
 **In short:** Corelyze reads your phone's hardware and software details on the phone itself and shows them to you.
 There is no account and no server of ours, and your device information is never uploaded. To fix crashes and
 understand how the app is used in general, the app uses Google Firebase Crashlytics (crash reports) and Firebase
 Analytics (basic app events such as app opens and screens viewed, with device identifiers including the advertising
-ID). Pro is bought through Google Play. We never sell data.
+ID). Pro is optional and is bought through Google Play (one-time or yearly). We never sell data.
 
 ## 1. What the app processes, and where
 All processing happens on your device. Anything the app stores is kept only in its private storage (local database
@@ -39,6 +39,9 @@ tap the feature that needs them; you can refuse or revoke them at any time.
   other identifiers.
 - **Camera** — camera test preview, colour picker and magnifier: live preview only. Nothing is recorded or saved. (Camera specifications need no permission.)
 - **Microphone** — microphone test (records 3 seconds, plays it back and deletes it) and sound meter (live level only, nothing recorded).
+- **Display over other apps** (optional Pro live monitor) — a small bubble with Corelyze's own CPU, RAM and battery
+  readings over other apps. You grant this special access in system settings and can revoke it at any time. The
+  bubble reads nothing from other apps or your screen.
 - Normal permissions declared without prompts: internet and network state (Firebase, Google Play), Wi-Fi state
   (Wi-Fi details), vibration and biometrics (hardware tests), run at startup (re-schedule widget refresh), advertising
   ID (Firebase Analytics).
@@ -56,8 +59,9 @@ The app includes Google components that follow Google's privacy policy (https://
   https://firebase.google.com/support/privacy
 - **Firebase Analytics** (release builds) — automatically collected events (first open, sessions, screens viewed,
   in-app purchase events) with an app instance ID and the advertising ID. No device-info values are logged.
-- **Google Play Billing** — the one-time Pro purchase. Google handles payment; the app only learns whether your Google
-  account owns Pro.
+- **Google Play Billing** — optional Pro, as a one-time (lifetime) purchase or a yearly subscription. Google handles
+  payment and the subscription; the app only learns whether your Google account owns Pro. You can cancel a
+  subscription at any time in Google Play.
 - **Google Play in-app updates and in-app review** — to offer updates and, occasionally, a review prompt.
 - **Google AdMob and User Messaging Platform** — included but **turned off**: no ads are shown and AdMob is never
   started. If ads are ever turned on, this policy and an in-app consent screen will say so first.

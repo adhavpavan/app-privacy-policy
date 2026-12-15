@@ -1,6 +1,6 @@
 # Privacy Policy — Decibly: Sound Meter & dB
 
-Effective date: 25 October 2026 · Package `com.techdev.decibly` · Contact: support@burrowbit.com
+Effective date: 15 December 2026 · Package `com.techdev.decibly` · Contact: support@burrowbit.com
 
 **In short:** Decibly measures sound levels on your phone and keeps what you record there. There is no account and no
 server of ours. Microphone sound is turned into levels in memory and is never uploaded. The only audio the app can
@@ -8,7 +8,7 @@ save is an optional event clip (about 10 seconds around a loud event), which is 
 private storage on your phone, is never uploaded and is never in a backup. The app does not use your location. To fix
 crashes and understand how the app is used in general, it uses Google Firebase Crashlytics (crash reports) and
 Firebase Analytics (basic app events such as app opens and screens viewed, with device identifiers including the
-advertising ID). This version shows no ads and sells nothing. We never sell data.
+advertising ID). This version shows no ads. Optional Decibly Pro is sold through Google Play. We never sell data.
 
 ## 1. What the app processes, and where
 All processing happens on your device. What the app stores is kept only in its private storage (a local database, the
@@ -73,10 +73,12 @@ The app includes Google components that follow Google's privacy policy (https://
 - **Firebase Analytics** (release builds) — automatically collected events (first open, sessions, screens viewed)
   with an app instance ID and the advertising ID. Your audio, clips, levels, sessions, places and notes are not sent.
 - **Google Play in-app updates and in-app review** — to offer updates and, occasionally, a review prompt.
-- **Google Play Billing** — included for a possible future one-time "Pro" purchase, but **not active in this version**:
-  every feature is free and nothing can be bought.
+- **Google Play Billing** — sells optional Decibly Pro (a one-time lifetime purchase or a yearly subscription,
+  sometimes with a free trial). Google Play handles the payment; we never see your card or payment details. The app
+  only learns whether your Google account owns Pro, and keeps that answer on your phone. Everything that worked before
+  stays free.
 - **Google AdMob and User Messaging Platform** — included for possible future ads, but **not active in this version**:
-  no ads are shown and AdMob is never started. If ads or purchases are ever turned on, this policy will be updated
+  no ads are shown and AdMob is never started. If ads are ever turned on, this policy will be updated
   first and the app will ask for consent where the law requires it. Audio will never be passed to ads.
 
 ## 5. Sharing and selling

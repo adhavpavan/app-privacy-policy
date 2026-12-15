@@ -1,6 +1,6 @@
 # Privacy Policy — Chargewise: Battery Health
 
-Effective date: 22 November 2026 · Package `com.techdev.chargewise` · Contact: support@burrowbit.com
+Effective date: 15 December 2026 · Package `com.techdev.chargewise` · Contact: support@burrowbit.com
 
 **In short:** Chargewise reads your phone's battery information on the phone itself and keeps your battery history
 there. There is no account and no server of ours, and your battery data is never uploaded. To fix crashes and
@@ -51,10 +51,11 @@ The app includes Google components that follow Google's privacy policy (https://
 - **Firebase Analytics** (release builds) — automatically collected events (first open, sessions, screens viewed)
   with an app instance ID and the advertising ID. Your battery readings and history are not sent.
 - **Google Play in-app updates and in-app review** — to offer updates and, occasionally, a review prompt.
-- **Google Play Billing** — included for a possible future one-time "Pro" purchase, but **not active in this version**:
-  every feature is free and nothing can be bought.
+- **Google Play Billing** — for the optional Pro upgrade: a one-time purchase or a yearly subscription (with a 7-day
+  free trial where Google Play offers it). Google handles the payment; the app receives no payment details and only
+  learns whether your Google account owns Pro. Every feature that was free stays free.
 - **Google AdMob and User Messaging Platform** — included for possible future ads, but **not active in this version**:
-  no ads are shown and AdMob is never started. If ads or purchases are ever turned on, this policy will be updated
+  no ads are shown and AdMob is never started. If ads are ever turned on, this policy will be updated
   first and the app will ask for consent where the law requires it.
 
 ## 5. Sharing and selling
