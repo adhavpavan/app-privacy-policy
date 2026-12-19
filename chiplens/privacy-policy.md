@@ -1,11 +1,11 @@
-# Privacy Policy — Chiplens for iPhone and iPad
+# Privacy Policy — Battery Health & Device Info for iPhone and iPad
 
 Effective date: 2026-11-24
 
-**In short:** Chiplens collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
+**In short:** Battery Health & Device Info collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
 stays on your device.
 
-This policy explains how Chiplens ("the app", "we"), bundle ID `com.techdev.chiplens`, handles information.
+This policy explains how Battery Health & Device Info ("the app", "we"), bundle ID `com.techdev.chiplens`, handles information.
 
 ## 1. What the app uses, and where it stays
 | Information | Why | Where it stays |
