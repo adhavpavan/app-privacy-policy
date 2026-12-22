@@ -1,6 +1,6 @@
 # Privacy Policy: WidgetWell for iPhone, iPad, Mac, Apple Vision Pro and Apple Watch
 
-Effective date: 2026-11-28
+Effective date: 2026-12-20
 
 **In short:** WidgetWell collects no data. No account, no servers of ours, no ads, no analytics, no tracking. What you
 create stays on your devices.
@@ -23,7 +23,7 @@ We do not collect your name, e-mail address, contacts, precise location, photos 
 | Service | When | What is sent |
 |---|---|---|
 | Apple Weather (WeatherKit) | You use a weather widget | Approximate location (Apple's privacy policy applies) |
-| Open-Meteo | Only if Apple Weather is unavailable, or for air quality | Coordinates rounded to about 1 km |
+| MET Norway (api.met.no) | Only if Apple Weather is unavailable | Coordinates rounded to about 1 km |
 | App Store | Once a day, to check for a newer version | The app's ID and your store country |
 
 None of these requests contains an identifier, account or anything linked to you.
