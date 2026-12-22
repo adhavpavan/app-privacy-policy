@@ -22,7 +22,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | ScanIt: QR & Barcode Reader (iOS, formerly QR Buddy) | `com.techdev.qrbuddy` | https://adhavpavan.github.io/app-privacy-policy/qrbuddy/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/qrbuddy/support/ |
 | Remote-IO: TV Remote Control (iOS) | `com.techdev.remotio` | https://adhavpavan.github.io/app-privacy-policy/remotio/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/remotio/support/ |
 | Chiplens: Device Info & Specs (iOS, iPadOS, macOS) | `com.techdev.chiplens` | https://adhavpavan.github.io/app-privacy-policy/chiplens/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/chiplens/support/ |
-| Long Screenshot & Stitch (iOS, iPadOS; project Fullscroll) | `com.techdev.fullscroll` | https://adhavpavan.github.io/app-privacy-policy/fullscroll/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/fullscroll/support/ |
+| Long Screenshot & Stitch (iOS, iPadOS; project Fullscroll) | `com.techdev.fullscroll` | https://adhavpavan.github.io/app-privacy-policy/long-screenshot/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/long-screenshot/support/ (older builds: `fullscroll/`) |
 | Pagemint: PDF Editor & Scanner (iOS, iPadOS) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/pagemint/support/ |
 | Pagemint: PDF Reader & Editor (Android) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint-android/ (crash reports only) |
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
@@ -75,7 +75,7 @@ the source of truth is the app repo.
 |---|---|---|
 | Focused | `docs/playstore/policy/privacy-policy.md`, `privacy-policy.html` | `focused/privacy-policy.md`, `focused/index.html` |
 | Focused iOS | `focused-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `focused-ios/privacy-policy.md`, `focused-ios/index.html`, `focused-ios/support/index.html` |
-| Fullscroll | `screenshot-stitch-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (copied by `scripts/sync_policy.sh`) | `fullscroll/privacy-policy.md`, `fullscroll/index.html`, `fullscroll/support/index.html` |
+| Fullscroll | `screenshot-stitch-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (copied by `scripts/sync_policy.sh`) | `long-screenshot/privacy-policy.md`, `long-screenshot/index.html`, `long-screenshot/support/index.html` (`fullscroll/` kept for older builds) |
 | WidgetWell | `all-in-one-widgets-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (copied by `scripts/sync_policy.sh`) | `widgetwell/privacy-policy.md`, `widgetwell/index.html`, `widgetwell/support/index.html` |
 | Corelyze | `docs/playstore/policy/privacy-policy.md` (HTML rendered by `scripts/policy_md2html.py`) | `corelyze/privacy-policy.md`, `corelyze/index.html` |
 | Chargewise | `docs/playstore/policy/privacy-policy.md`, `privacy-policy.html` | `chargewise/privacy-policy.md`, `chargewise/index.html` |
