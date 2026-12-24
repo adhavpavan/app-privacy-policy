@@ -25,6 +25,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | Long Screenshot & Stitch (iOS, iPadOS; project Fullscroll) | `com.techdev.fullscroll` | https://adhavpavan.github.io/app-privacy-policy/long-screenshot/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/long-screenshot/support/ (older builds: `fullscroll/`) |
 | Pagemint: PDF Editor & Scanner (iOS, iPadOS) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/pagemint/support/ |
 | Pagemint: PDF Reader & Editor (Android) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint-android/ (crash reports only) |
+| Termbay: SSH Terminal & SFTP (iOS, iPadOS) | `com.techdev.termbay` | https://adhavpavan.github.io/app-privacy-policy/termbay/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/termbay/support/ |
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
 | Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 | StoryHall: Family Museum (visionOS) | `com.techdev.memoryverse` | https://adhavpavan.github.io/app-privacy-policy/storyhall/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/storyhall/support/ |
@@ -50,6 +51,7 @@ Any policy change updates all three, saying the same thing: the app repo `docs/p
 | spokenote | `spokenote` |
 | long-screenshot | `fullscroll` |
 | all-in-one-pdf-ios | `pagemint` |
+| ShellPilot | `termbay` |
 | widgetwell | `widgetwell` |
 | stress-pulse | `stress-pulse` |
 | scanit | `qrbuddy` |
@@ -94,6 +96,7 @@ the source of truth is the app repo.
 | Chiplens (iOS) | `new-apps/research/device-info-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `chiplens/privacy-policy.md`, `chiplens/index.html`, `chiplens/support/index.html` |
 | Narrately (iOS) | `new-apps/lumen/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (source still says Read Aloud; rename to Narrately when copying) | `readitaloud/privacy-policy.md`, `readitaloud/index.html`, `readitaloud/support/index.html` |
 | Spaceroom (iOS) | `new-apps/photo-cleaner-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` | `spaceroom/privacy-policy.md`, `spaceroom/index.html`, `spaceroom/support/index.html` |
+| Termbay (iOS) | `new-apps/ShellPilot/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (or `scripts/sync_policy.sh`) | `termbay/privacy-policy.md`, `termbay/index.html`, `termbay/support/index.html` |
 | Pagemint (iOS) | `new-apps/all-in-one-pdf-ios/docs/policy/privacy-policy.md`, `privacy-policy.html`, `support.html` (or `scripts/sync_policy.sh`) | `pagemint/privacy-policy.md`, `pagemint/index.html`, `pagemint/support/index.html` |
 
 Focused (`focused-screentime-control` repo):
