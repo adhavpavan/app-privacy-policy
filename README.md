@@ -26,6 +26,7 @@ Public privacy policies for TechDev Android and iOS apps, served with GitHub Pag
 | Pagemint: PDF Editor & Scanner (iOS, iPadOS) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/pagemint/support/ |
 | Pagemint: PDF Reader & Editor (Android) | `com.techdev.pdfeditor` | https://adhavpavan.github.io/app-privacy-policy/pagemint-android/ (crash reports only) |
 | Termbay: SSH Terminal & SFTP (iOS, iPadOS) | `com.techdev.termbay` | https://adhavpavan.github.io/app-privacy-policy/termbay/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/termbay/support/ |
+| Babysky: Newborn Baby Tracker (iOS, iPadOS) | `com.techdev.babysky` | https://adhavpavan.github.io/app-privacy-policy/babysky/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/babysky/support/ |
 | WidgetWell: Aesthetic Widgets (iOS, iPadOS, visionOS, watchOS) | `com.techdev.widgetwell` | https://adhavpavan.github.io/app-privacy-policy/widgetwell/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/widgetwell/support/ |
 | Stress Pulse: HRV Monitor (iOS, iPadOS, watchOS) | `com.techdev.stresspulse` | https://adhavpavan.github.io/app-privacy-policy/stress-pulse/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/stress-pulse/support/ |
 | StoryHall: Family Museum (visionOS) | `com.techdev.memoryverse` | https://adhavpavan.github.io/app-privacy-policy/storyhall/ (no data collected) · support: https://adhavpavan.github.io/app-privacy-policy/storyhall/support/ |
@@ -52,6 +53,7 @@ Any policy change updates all three, saying the same thing: the app repo `docs/p
 | long-screenshot | `fullscroll` |
 | all-in-one-pdf-ios | `pagemint` |
 | termbay | `termbay` |
+| babysky | `babysky` |
 | widgetwell | `widgetwell` |
 | stress-pulse | `stress-pulse` |
 | scanit | `qrbuddy` |
