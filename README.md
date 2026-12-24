@@ -51,7 +51,7 @@ Any policy change updates all three, saying the same thing: the app repo `docs/p
 | spokenote | `spokenote` |
 | long-screenshot | `fullscroll` |
 | all-in-one-pdf-ios | `pagemint` |
-| ShellPilot | `termbay` |
+| termbay | `termbay` |
 | widgetwell | `widgetwell` |
 | stress-pulse | `stress-pulse` |
 | scanit | `qrbuddy` |
