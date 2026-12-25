@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Quotebill</title>
+<meta name="description" content="Help and contact for Quotebill for iPhone and iPad.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --page: #f6f8fb; --card: #ffffff; --ink: #0f172a; --muted: #475569; --line: #e2e8f0;
+    --brand: #5b2fd6; --brand-soft: #efe9fd; --ok: #059669; --ok-soft: #e7f7f1;
+    --radius: 16px; --shadow: 0 1px 2px rgba(15,23,42,.06), 0 4px 16px rgba(15,23,42,.05);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0b1018; --card: #121a26; --ink: #e5ebf3; --muted: #9aa8bb; --line: #223044;
+      --brand: #b79bff; --brand-soft: #241a40; --ok: #34d399; --ok-soft: #0f2a22;
+      --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--page); color: var(--ink);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif;
+  }
+  a { color: var(--brand); text-underline-offset: 2px; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 16px 64px; }
+  header.hero { display: flex; gap: 16px; align-items: center; margin-bottom: 24px; }
+  .logo {
+    flex: none; width: 56px; height: 56px; border-radius: 16px;
+    background: linear-gradient(135deg, var(--brand), #8b5cf6);
+    display: grid; place-items: center; color: #fff;
+  }
+  .logo svg { width: 30px; height: 30px; }
+  h1 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.2; margin: 0; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: .92rem; margin-top: 4px; }
+  .summary {
+    background: var(--ok-soft); border: 1px solid color-mix(in srgb, var(--ok) 30%, transparent);
+    border-radius: var(--radius); padding: 16px 18px; margin: 0 0 20px;
+  }
+  .summary strong { color: var(--ok); }
+  nav.toc {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 14px 18px; margin-bottom: 20px; box-shadow: var(--shadow);
+  }
+  nav.toc ol { margin: 6px 0 0; padding-left: 1.3em; columns: 2; column-gap: 32px; }
+  nav.toc li { break-inside: avoid; margin: 2px 0; }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  section {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 20px 22px; margin-bottom: 16px; box-shadow: var(--shadow);
+  }
+  h2 { font-size: 1.2rem; margin: 0 0 10px; line-height: 1.3; }
+  h2 .n { color: var(--brand); margin-right: 6px; }
+  h3 { font-size: 1rem; margin: 18px 0 6px; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 1.25em; }
+  li { margin: 4px 0; }
+  .muted { color: var(--muted); }
+  .table-wrap { overflow-x: auto; margin: 12px 0 4px; border: 1px solid var(--line); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--brand-soft); font-weight: 600; }
+  tr:last-child td { border-bottom: 0; }
+  .pill {
+    display: inline-block; font-size: .78rem; font-weight: 600; padding: 2px 8px; border-radius: 999px;
+    background: var(--brand-soft); color: var(--brand); vertical-align: middle;
+  }
+  footer { color: var(--muted); font-size: .9rem; text-align: center; margin-top: 28px; }
+  @media (max-width: 600px) {
+    .wrap { padding-top: 20px; }
+    section { padding: 16px; }
+    nav.toc ol { columns: 1; }
+  }
+  @media print {
+    body { background: #fff; color: #000; }
+    section, nav.toc { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="logo" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/></svg>
+    </div>
+    <div>
+      <h1>Support</h1>
+      <div class="meta">Quotebill for iPhone and iPad</div>
+    </div>
+  </header>
+
+  <p class="summary"><strong>Need help?</strong> Write to <a href="mailto:support@burrowbit.com">support@burrowbit.com</a>. We usually reply within two working days. Please include your device model, iOS version and what you were trying to do. Never send invoices or client details.</p>
+
+  <section>
+    <h2><span class="n">1.</span>Getting started</h2>
+<ul>
+<li>Enter your business in Settings › Business. Without it a paper shows only the number and the lines.</li>
+<li>Home › New › New estimate. Add a client and lines, then tap Issue. The paper gets its number and can be shared as PDF.</li>
+<li>To look around first, open the sample data on the empty Home screen. It is kept apart from your own data.</li>
+</ul>
+  </section>
+
+  <section>
+    <h2><span class="n">2.</span>Common questions</h2>
+<ul>
+<li><strong>Extra work:</strong> open the job and tap Add a change to the agreed work. It counts after the client accepted it.</li>
+<li><strong>Deposit:</strong> add it as a payment on the job. The next invoice subtracts it.</li>
+<li><strong>Correct an issued invoice:</strong> open it, More › Void, then Make a corrected copy. The number of a void invoice is not used again.</li>
+<li><strong>Next number:</strong> Settings › Numbers. The start can be raised at any time.</li>
+<li><strong>iPhone and iPad:</strong> Settings › Your data › Sync with iCloud on both, with the same Apple Account. Sync is part of Pro.</li>
+<li><strong>New device without iCloud:</strong> make a backup on the old one, move the file and restore it on the new one.</li>
+<li><strong>Quotebill Pro:</strong> adds sync with iCloud, all eight designs with the watermark, more than one business, recurring invoices and purchase orders. Everything else is free. The yearly plan starts with a free trial of 7 days for new subscribers; cancel at least 24 hours before it ends and you pay nothing. Bought it on another device? Tap Restore purchases in Settings, with the same Apple Account. Cancel a subscription in the Settings app of your device, under your name, Subscriptions. What you made with Pro stays when it ends.</li>
+<li><strong>Taxes:</strong> you enter the rates that apply to you. The app does not know the tax rules of your country and does not replace a tax adviser.</li>
+<li><strong>E-invoices:</strong> the app writes PDF files. It does not create structured e-invoices such as XRechnung or Factur-X.</li>
+</ul>
+  </section>
+
+  <section>
+    <h2><span class="n">3.</span>Legal</h2>
+<ul>
+<li><a href="../">Privacy policy</a> (no data collected)</li>
+<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (Apple standard EULA)</a></li>
+</ul>
+  </section>
+
+  <footer>© 2026 Quotebill · <a href="mailto:support@burrowbit.com">support@burrowbit.com</a></footer>
+</main>
+</body>
+</html>
