@@ -1,9 +1,9 @@
 # Privacy Policy — Battery Health & Device Info for iPhone and iPad
 
-Effective date: 2026-11-24
+Effective date: 2026-12-25
 
 **In short:** Battery Health & Device Info collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
-stays on your device.
+stays on your device, and in your own private iCloud only if you turn on My Devices.
 
 This policy explains how Battery Health & Device Info ("the app", "we"), bundle ID `com.techdev.chiplens`, handles information.
 
@@ -12,6 +12,7 @@ This policy explains how Battery Health & Device Info ("the app", "we"), bundle 
 |---|---|---|
 | Device facts (model, chip, memory, storage, battery level, network type, sensors) | To show them to you | Read live on your device; never sent anywhere |
 | Battery Analytics file you import | To show battery health and cycles | Parsed on your device; only the extracted numbers are kept, on your device |
+| My Devices (optional, off until you turn it on) | To show the battery of your iPhone, iPad and Mac in one list | Each device's battery summary and imported log numbers are kept in your own private iCloud database (Apple CloudKit). Only devices signed in to your Apple ID can read them; we cannot |
 | Battery level history, Checkup results, settings | History charts, results, your preferences | On your device (the app's private storage and its widgets) |
 | Questions to "Ask about my device" | To answer them | Answered on your device by Apple Intelligence; not stored by us, not sent to us |
 | Purchases (if offered) | To unlock Pro features | Handled by Apple. We receive no payment details |
@@ -35,7 +36,7 @@ We do not sell, rent or share any information. The app collects no personal info
 children.
 
 ## 5. Keeping and deleting data
-Everything stays on your device and in your own device backups. Delete the app to remove all its data.
+Everything stays on your device, in your own device backups and, if you turn on My Devices, in your own private iCloud. Battery › My Devices › Turn off and remove this device deletes this device's synced records from your iCloud; Remove from My Devices deletes another device's. Delete the app to remove all its data from the device.
 
 ## 6. Changes
 We update this page when the app changes; the effective date is at the top.
