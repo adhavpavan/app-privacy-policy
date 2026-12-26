@@ -1,8 +1,8 @@
 # Privacy Policy — WiFi Analyzer & Who's on WiFi
 
-Effective date: 1 November 2026 · Package `com.techdev.wifianalyzer` · Contact: support@burrowbit.com
+Effective date: 1 November 2026 · Updated 26 December 2026 (Android TV app, section 12) · Package `com.techdev.wifianalyzer` · Contact: support@burrowbit.com
 
-**In short:** WiFi Analyzer is made by TechDev. There is no account and no server of ours, and nothing about your network is uploaded. Device names, your labels, scans, room checks and saved Wake-on-LAN targets stay on this phone. Android requires location permission before an app may see Wi-Fi names; the app never reads your position, never stores it and never uses location in the background. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include network names, IP or hardware addresses, or device names, and you can turn analytics off in Settings. We never sell data.
+**In short:** WiFi Analyzer is made by TechDev. There is no account and no server of ours, and nothing about your network is uploaded. Device names, your labels, scans, room checks and saved Wake-on-LAN targets stay on this phone. Android requires location permission before an app may see Wi-Fi names; the app never reads your position, never stores it and never uses location in the background. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include network names, IP or hardware addresses, or device names, and you can turn analytics off in Settings. We never sell data. The Android TV version of the app is covered too; section 12 lists how it differs.
 
 ## 1. What the app processes, and where
 All processing happens on your device. What the app stores is kept only in its private storage, which other apps cannot read.
@@ -60,3 +60,22 @@ We may update this policy when the app changes. The current version, with its ef
 
 ## 11. Contact
 Questions or requests about privacy: support@burrowbit.com. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.
+
+## 12. The Android TV app
+The same Google Play listing (`com.techdev.wifianalyzer`) installs a version built for Android TV and Google TV. This policy covers it, with these differences:
+
+- **No analytics, crash reporting or ads.** The TV app includes no Firebase, no AdMob and does not use the advertising ID.
+- **Stored on the TV only:** devices you marked as yours, the device identities seen in earlier scans (to spot new ones), the last scan summary, speed test history, your theme and sound settings, and the guest Wi-Fi name, password and security type you type for the guest QR code. Clear speed history in Settings; uninstalling the app removes everything. Android may include these settings in your own Google account backup if device backup is on.
+- **Permissions:** Wi-Fi and network (`INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_WIFI_STATE`, `CHANGE_WIFI_STATE`, `CHANGE_WIFI_MULTICAST_STATE`) and location (`ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`), asked only when you open nearby networks, because Android requires it for Wi-Fi scan results. Your position is never read or stored. The TV app sends no notifications and runs no background checks.
+
+Network checks you start, and the servers they contact:
+
+- **Speed test:** Cloudflare's speed test servers (speed.cloudflare.com), which also report the public IP address and internet provider shown on the network details screen. If that fails, the app asks 1.1.1.1 (Cloudflare) for the public IP address instead.
+- **Fix buffering and internet checks:** short "is the internet reachable" requests to connectivitycheck.gstatic.com, play.google.com, www.youtube.com and cp.cloudflare.com, plus the speed test above.
+- **Streaming apps check:** one HTTPS request each to YouTube, Netflix, Prime Video, Disney+, JioHotstar, Spotify, Google Play and Twitch, to time how fast they answer. Nothing is downloaded or signed in to.
+- **Tools** (ping, traceroute, DNS lookup, port check, Wake-on-LAN): only the address you choose, or the suggested one (your router or google.com).
+- **Device scan:** only addresses on your own local network.
+
+These requests carry no information about your devices or scans. Like any internet request, they reveal your public IP address to the server that answers.
+
+- **Purchases:** TV Pro is a separate Google Play subscription, handled by Google Play Billing as in section 5.

@@ -89,10 +89,10 @@
     </div>
     <div>
       <h1>Privacy Policy</h1>
-      <div class="meta">WiFi Analyzer &amp; Who’s on WiFi for Android · Effective date: 1 November 2026</div>
+      <div class="meta">WiFi Analyzer &amp; Who’s on WiFi for Android · Effective date: 1 November 2026 · Updated 26 December 2026</div>
     </div>
   </header>
-  <p class="summary"><strong>In short:</strong> WiFi Analyzer is made by TechDev. There is no account and no server of ours, and nothing about your network is uploaded. Device names, your labels, scans, room checks and saved Wake-on-LAN targets stay on this phone. Android requires location permission before an app may see Wi-Fi names; the app never reads your position, never stores it and never uses location in the background. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include network names, IP or hardware addresses, or device names, and you can turn analytics off in Settings. We never sell data.</p>
+  <p class="summary"><strong>In short:</strong> WiFi Analyzer is made by TechDev. There is no account and no server of ours, and nothing about your network is uploaded. Device names, your labels, scans, room checks and saved Wake-on-LAN targets stay on this phone. Android requires location permission before an app may see Wi-Fi names; the app never reads your position, never stores it and never uses location in the background. To fix crashes and understand general usage, release builds use Google Firebase Crashlytics and Firebase Analytics. Those reports never include network names, IP or hardware addresses, or device names, and you can turn analytics off in Settings. We never sell data. The Android TV version of the app is covered too; section 12 lists how it differs.</p>
   <nav class="toc" aria-label="Contents">
     <strong>Contents</strong>
     <ol>
@@ -107,6 +107,7 @@
       <li><a href="#s9">Security</a></li>
       <li><a href="#s10">Changes</a></li>
       <li><a href="#s11">Contact</a></li>
+      <li><a href="#s12">The Android TV app</a></li>
     </ol>
   </nav>
   <section id="s1">
@@ -166,6 +167,15 @@
   <section id="s11">
     <h2><span class="n">11.</span>Contact</h2>
     <p>Questions or requests about privacy: <a href="mailto:support@burrowbit.com">support@burrowbit.com</a>. When you use Contact us, your e-mail app adds the app version, Android version and phone model so we can help.</p>
+  </section>
+  <section id="s12">
+    <h2><span class="n">12.</span>The Android TV app</h2>
+    <p>The same Google Play listing (<code>com.techdev.wifianalyzer</code>) installs a version built for Android TV and Google TV. This policy covers it, with these differences:</p>
+    <ul><li><strong>No analytics, crash reporting or ads.</strong> The TV app includes no Firebase, no AdMob and does not use the advertising ID.</li><li><strong>Stored on the TV only:</strong> devices you marked as yours, the device identities seen in earlier scans (to spot new ones), the last scan summary, speed test history, your theme and sound settings, and the guest Wi-Fi name, password and security type you type for the guest QR code. Clear speed history in Settings; uninstalling the app removes everything. Android may include these settings in your own Google account backup if device backup is on.</li><li><strong>Permissions:</strong> Wi-Fi and network (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>) and location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>), asked only when you open nearby networks, because Android requires it for Wi-Fi scan results. Your position is never read or stored. The TV app sends no notifications and runs no background checks.</li></ul>
+    <p>Network checks you start, and the servers they contact:</p>
+    <ul><li><strong>Speed test:</strong> Cloudflare's speed test servers (speed.cloudflare.com), which also report the public IP address and internet provider shown on the network details screen. If that fails, the app asks 1.1.1.1 (Cloudflare) for the public IP address instead.</li><li><strong>Fix buffering and internet checks:</strong> short "is the internet reachable" requests to connectivitycheck.gstatic.com, play.google.com, www.youtube.com and cp.cloudflare.com, plus the speed test above.</li><li><strong>Streaming apps check:</strong> one HTTPS request each to YouTube, Netflix, Prime Video, Disney+, JioHotstar, Spotify, Google Play and Twitch, to time how fast they answer. Nothing is downloaded or signed in to.</li><li><strong>Tools</strong> (ping, traceroute, DNS lookup, port check, Wake-on-LAN): only the address you choose, or the suggested one (your router or google.com).</li><li><strong>Device scan:</strong> only addresses on your own local network.</li></ul>
+    <p>These requests carry no information about your devices or scans. Like any internet request, they reveal your public IP address to the server that answers.</p>
+    <ul><li><strong>Purchases:</strong> TV Pro is a separate Google Play subscription, handled by Google Play Billing as in section 5.</li></ul>
   </section>
 
   <footer>© 2026 WiFi Analyzer &amp; Who’s on WiFi · Your network stays on your phone.</footer>
