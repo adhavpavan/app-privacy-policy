@@ -1,6 +1,6 @@
 # Privacy Policy — StoryHall for Apple Vision Pro
 
-Effective date: 2026-11-29 · Developer: Pavan Adhav
+Effective date: 2026-12-29 · Developer: Pavan Adhav
 
 **In short:** StoryHall collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
 stays on your device.
@@ -15,7 +15,7 @@ This policy explains how StoryHall ("the app", "we"), bundle ID `com.techdev.mem
 | Museum files you export | To keep or share a museum | Wherever you save them. Anyone with the file can open it |
 | Your settings | To run the features you use | On your device |
 | Where your photos were taken (the location saved inside a photo, or a place name you type) | To show your trips on the travel map | Read on your device. To draw the map and name a town, the app asks Apple Maps (see section 3) |
-| Purchases (StoreKit) | To unlock StoryHall Pro (yearly or lifetime) | Handled by Apple. We receive no payment details |
+| Purchases (StoreKit) | To unlock StoryHall Pro (yearly or lifetime) | Handled by Apple. The app sees only which Pro plan is active and when it ends. Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, location, photos or any identifier. Nothing reaches us.
 

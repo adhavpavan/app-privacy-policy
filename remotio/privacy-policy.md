@@ -1,6 +1,6 @@
 # Privacy Policy — Remote-IO for iPhone, iPad and Apple Watch
 
-Effective date: 2026-11-21
+Effective date: 2026-12-29
 
 **In short:** Remote-IO collects no data. No account, no servers of ours, no ads, no analytics, no tracking. The app
 talks only to your TV and the smart-home devices you add on your home network and, if you allow it, to Apple Home
@@ -24,6 +24,7 @@ Published at https://adhavpavan.github.io/app-privacy-policy/remotio/ (support: 
 | Your own Home Assistant server, if you connect it: its address on your network and the long-lived access token you paste | To show and control the devices and scenes your Home Assistant manages | Address in the app's shared storage on your device; token in the iOS Keychain on this device only (or your iCloud Keychain if you turn on "Also sync Home device keys"). The token is sent only to your Home Assistant on your home network, never to us or anyone else. Delete it any time in Home Assistant or by removing it in Remote-IO |
 | On Apple Watch: your TV names, which TV is current, and your accent colour; the buttons you press on the watch | So the watch remote can show your TVs by name and send buttons | Passed between your iPhone and your paired Apple Watch by Apple's WatchConnectivity (direct, not through any server of ours). The watch can't reach the TV itself: each press goes to Remote-IO on your iPhone, which sends it to the TV over your Wi-Fi. Nothing is stored on the watch beyond what iOS keeps for that connection |
 | A short copy of your ACs' and scenes' names and last-known state | So the app's own widgets, Control Center controls and Siri can show and list them | On your device, in the app's shared storage. Not sent anywhere |
+| Purchases (optional Pro) | To unlock Pro features | Handled by Apple. The app sees only which Pro plan is active, when it ends and the version you first downloaded (to keep features for early users). Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, location, photos, voice recordings, or any identifier.
 
