@@ -1,6 +1,6 @@
 # Privacy Policy — Spaceroom: Photo Cleaner for iPhone and iPad
 
-Effective date: 8 December 2026
+Effective date: 29 December 2026
 
 **In short:** Spaceroom collects no data. No account, no servers of ours, no ads, no analytics, no tracking. Your
 photos, videos and contacts are checked on your device and never leave it.
@@ -18,7 +18,7 @@ This policy explains how Spaceroom ("the app", "we"), made by Burrowbit (Pooja A
 | Contacts (optional) | To find duplicate and empty contacts and merge or remove them when you ask | On your device. Before any change the app saves a backup file (vCard) on your device that you can share or keep. The notes field is never read |
 | Folders you pick in Files or iCloud Drive (Pro: big files) | To list files over 50 MB | Read on your device only while you look at them |
 | The box (items you staged), receipts, keep rules, theme and settings | To run the features you use | On your device |
-| Purchases (if offered) | To unlock Pro tools | Handled by Apple. We receive no payment details |
+| Purchases (optional Pro) | To unlock Pro tools | Handled by Apple. The app sees only which Pro plan is active and when it ends. Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, location, photos or any identifier.
 

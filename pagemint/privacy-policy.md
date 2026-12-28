@@ -1,6 +1,6 @@
 # Privacy Policy — Pagemint for iPhone and iPad
 
-Effective date: 2026-12-07
+Effective date: 2026-12-29
 
 **In short:** Pagemint collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
 stays on your device.
@@ -15,7 +15,7 @@ This policy explains how Pagemint ("the app", "we"), bundle ID `com.techdev.pdfe
 | Saved signatures and stamps | To sign documents again | On your device, encrypted with a key kept in the device's Keychain. They are not included in iCloud sync |
 | PDF passwords you choose to remember | To open those files without typing the password | In the device's Keychain, this device only |
 | Your settings | To remember your choices | On your device |
-| Purchases (if offered) | To unlock Pro features | Handled by Apple. We receive no payment details |
+| Purchases (optional Pro) | To unlock Pro features | Handled by Apple. The app sees only which Pro plan is active and when it ends. Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, location, photos or any identifier.
 

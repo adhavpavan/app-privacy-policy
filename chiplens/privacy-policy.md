@@ -1,6 +1,6 @@
 # Privacy Policy — Battery Health & Device Info for iPhone and iPad
 
-Effective date: 2026-12-25
+Effective date: 2026-12-29
 
 **In short:** Battery Health & Device Info collects no data. No account, no servers, no ads, no analytics, no tracking. What you create
 stays on your device, and in your own private iCloud only if you turn on My Devices.
@@ -15,7 +15,7 @@ This policy explains how Battery Health & Device Info ("the app", "we"), bundle 
 | My Devices (optional, off until you turn it on) | To show the battery of your iPhone, iPad and Mac in one list | Each device's battery summary and imported log numbers are kept in your own private iCloud database (Apple CloudKit). Only devices signed in to your Apple ID can read them; we cannot |
 | Battery level history, Checkup results, settings | History charts, results, your preferences | On your device (the app's private storage and its widgets) |
 | Questions to "Ask about my device" | To answer them | Answered on your device by Apple Intelligence; not stored by us, not sent to us |
-| Purchases (if offered) | To unlock Pro features | Handled by Apple. We receive no payment details |
+| Purchases (optional Pro) | To unlock Pro features | Handled by Apple. The app sees only which Pro plan is active, when it ends and the version you first downloaded (to keep features for early users). Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, location, photos or any identifier.
 

@@ -1,6 +1,6 @@
 # Privacy Policy — WiFi Analyzer for iPhone, iPad and Mac
 
-Effective date: 2026-11-21
+Effective date: 2026-12-29
 
 **In short:** WiFi Analyzer collects no data. No account, no servers of ours, no ads, no analytics, no tracking. Your
 device list, labels and scan history stay on your device (and, only if you turn on iCloud sync (when available), in your own private iCloud).
@@ -15,7 +15,7 @@ This policy explains how WiFi Analyzer ("the app", "we"), bundle ID `com.techdev
 | Wi-Fi name and router address | To show your network | Read from iOS/macOS when needed; not sent anywhere |
 | Settings | To remember your choices | On your device |
 | Device labels (names, icons, owner, notes, "yours" and watch marks), only if you turn on iCloud sync (when available) | To keep labels the same on your iPhone, iPad and Mac | Your own private iCloud database (Apple). We cannot access it |
-| Purchases (if offered) | To unlock Pro features | Handled by Apple. We receive no payment details |
+| Purchases (optional Pro) | To unlock Pro features | Handled by Apple. The app sees only which Pro plan is active, when it ends and the version you first downloaded (to keep features for early users). Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, photos, location or any identifier.
 

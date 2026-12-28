@@ -1,6 +1,6 @@
 # Privacy Policy: WidgetWell for iPhone, iPad, Mac, Apple Vision Pro and Apple Watch
 
-Effective date: 2026-12-20
+Effective date: 2026-12-29
 
 **In short:** WidgetWell collects no data. No account, no servers of ours, no ads, no analytics, no tracking. What you
 create stays on your devices.
@@ -15,7 +15,7 @@ This policy explains how WidgetWell ("the app", "we"), bundle ID `com.techdev.wi
 | Location (approximate) | Local weather and sunrise times | Used on the device; rounded coordinates go to the weather service below |
 | Calendar events and reminders | Calendar and to-do widgets | On your device |
 | Health (steps, activity, sleep, read only) | Health widgets | On your device; never shared |
-| Purchases (if offered later) | To unlock Pro | Handled by Apple; we receive no payment details |
+| Purchases (optional Pro) | To unlock Pro | Handled by Apple. The app sees only which Pro plan is active, when it ends and the version you first downloaded (to keep features for early users). Apple also notifies us of trials, purchases, renewals and refunds: the app, plan, price and country, with a transaction number we don't keep. No name, e-mail address or payment details. |
 
 We do not collect your name, e-mail address, contacts, precise location, photos or any identifier.
 
